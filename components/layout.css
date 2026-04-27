@@ -1,0 +1,107 @@
+/**
+ * Creative Agntcy — Layout Components
+ * Import tokens.css before this file.
+ */
+
+/* === Container === */
+.ca-container {
+  width: 100%;
+  max-width: var(--ca-container-xl);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--ca-space-8);
+  padding-right: var(--ca-space-8);
+}
+
+@media (max-width: 768px) {
+  .ca-container {
+    padding-left: var(--ca-space-5);
+    padding-right: var(--ca-space-5);
+  }
+}
+
+/* === Section === */
+.ca-section {
+  padding-top: var(--ca-space-24);
+  padding-bottom: var(--ca-space-24);
+}
+
+.ca-section--dark {
+  background: var(--ca-navy);
+  color: var(--ca-white);
+}
+
+.ca-section--light {
+  background: var(--ca-white);
+  color: var(--ca-navy);
+}
+
+.ca-section--subtle {
+  background: var(--ca-off-white);
+  color: var(--ca-navy);
+}
+
+/* === Accent Bar === */
+.ca-accent-bar {
+  display: block;
+  width: 48px;
+  height: 3px;
+  background: var(--ca-yellow);
+  margin-bottom: var(--ca-space-6);
+}
+
+/* === Card === */
+.ca-card {
+  background: var(--ca-white);
+  border: 1px solid var(--ca-border);
+  border-radius: var(--ca-radius-lg);
+  padding: var(--ca-space-8);
+  box-shadow: var(--ca-shadow-sm);
+  transition: box-shadow var(--ca-duration-normal) var(--ca-ease-default),
+              transform var(--ca-duration-normal) var(--ca-ease-default);
+}
+
+.ca-card:hover {
+  box-shadow: var(--ca-shadow-lg);
+  transform: translateY(-2px);
+}
+
+.ca-card--dark {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.1);
+  color: var(--ca-white);
+}
+
+/* === Grid === */
+.ca-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--ca-space-8);
+}
+
+.ca-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--ca-space-8);
+}
+
+.ca-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--ca-space-6);
+}
+
+@media (max-width: 1024px) {
+  .ca-grid-3,
+  .ca-grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .ca-grid-2,
+  .ca-grid-3,
+  .ca-grid-4 {
+    grid-template-columns: 1fr;
+  }
+}

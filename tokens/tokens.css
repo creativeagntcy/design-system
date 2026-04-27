@@ -1,0 +1,166 @@
+/**
+ * Creative Agntcy — Design Tokens
+ * Source of truth for all brand colors, spacing, typography, and motion.
+ * https://creativeagntcy.com
+ */
+
+:root {
+  /* ===========================
+     COLOR — PALETTE
+     =========================== */
+
+  /* Primary */
+  --ca-navy:        #1E2444;
+  --ca-navy-dark:   #161A35;
+  --ca-navy-light:  #2A3060;
+
+  /* Accent */
+  --ca-yellow:      #E8D44D;
+  --ca-yellow-dark: #D4BF3A;
+  --ca-yellow-light:#F2E47A;
+
+  /* Neutral */
+  --ca-white:       #FFFFFF;
+  --ca-off-white:   #F8F7F2;
+  --ca-gray-100:    #F5F5F5;
+  --ca-gray-200:    #E8E8E8;
+  --ca-gray-400:    #9CA3AF;
+  --ca-gray-600:    #6B7280;
+  --ca-gray-800:    #374151;
+  --ca-black:       #0A0B14;
+
+  /* Semantic */
+  --ca-text-primary:   var(--ca-navy);
+  --ca-text-secondary: var(--ca-gray-600);
+  --ca-text-inverse:   var(--ca-white);
+  --ca-bg-primary:     var(--ca-white);
+  --ca-bg-dark:        var(--ca-navy);
+  --ca-bg-subtle:      var(--ca-off-white);
+  --ca-border:         var(--ca-gray-200);
+  --ca-border-dark:    rgba(255, 255, 255, 0.12);
+
+
+  /* ===========================
+     TYPOGRAPHY — FAMILIES
+     =========================== */
+
+  --ca-font-heading: 'Playfair Display', Georgia, serif;
+  --ca-font-body:    'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --ca-font-mono:    'JetBrains Mono', 'Fira Code', 'Courier New', monospace;
+
+
+  /* ===========================
+     TYPOGRAPHY — SCALE
+     =========================== */
+
+  --ca-text-xs:   0.6875rem;  /* 11px */
+  --ca-text-sm:   0.875rem;   /* 14px */
+  --ca-text-base: 1rem;       /* 16px */
+  --ca-text-lg:   1.125rem;   /* 18px */
+  --ca-text-xl:   1.25rem;    /* 20px */
+  --ca-text-2xl:  1.5rem;     /* 24px */
+  --ca-text-3xl:  1.875rem;   /* 30px */
+  --ca-text-4xl:  2.25rem;    /* 36px */
+  --ca-text-5xl:  3rem;       /* 48px */
+  --ca-text-6xl:  3.75rem;    /* 60px */
+
+
+  /* ===========================
+     TYPOGRAPHY — WEIGHT
+     =========================== */
+
+  --ca-weight-light:    300;
+  --ca-weight-regular:  400;
+  --ca-weight-medium:   500;
+  --ca-weight-semibold: 600;
+  --ca-weight-bold:     700;
+  --ca-weight-black:    900;
+
+
+  /* ===========================
+     TYPOGRAPHY — LINE HEIGHT
+     =========================== */
+
+  --ca-leading-tight:  1.2;
+  --ca-leading-snug:   1.4;
+  --ca-leading-normal: 1.6;
+  --ca-leading-relaxed:1.8;
+
+
+  /* ===========================
+     TYPOGRAPHY — LETTER SPACING
+     =========================== */
+
+  --ca-tracking-tight:  -0.02em;
+  --ca-tracking-normal:  0;
+  --ca-tracking-wide:    0.05em;
+  --ca-tracking-wider:   0.1em;
+  --ca-tracking-widest:  0.2em;
+
+
+  /* ===========================
+     SPACING — SCALE (4px base)
+     =========================== */
+
+  --ca-space-1:  0.25rem;   /* 4px */
+  --ca-space-2:  0.5rem;    /* 8px */
+  --ca-space-3:  0.75rem;   /* 12px */
+  --ca-space-4:  1rem;      /* 16px */
+  --ca-space-5:  1.25rem;   /* 20px */
+  --ca-space-6:  1.5rem;    /* 24px */
+  --ca-space-8:  2rem;      /* 32px */
+  --ca-space-10: 2.5rem;    /* 40px */
+  --ca-space-12: 3rem;      /* 48px */
+  --ca-space-16: 4rem;      /* 64px */
+  --ca-space-20: 5rem;      /* 80px */
+  --ca-space-24: 6rem;      /* 96px */
+  --ca-space-32: 8rem;      /* 128px */
+
+
+  /* ===========================
+     BORDER RADIUS
+     =========================== */
+
+  --ca-radius-sm:   4px;
+  --ca-radius-md:   8px;
+  --ca-radius-lg:   12px;
+  --ca-radius-xl:   16px;
+  --ca-radius-2xl:  24px;
+  --ca-radius-full: 9999px;
+
+
+  /* ===========================
+     SHADOWS
+     =========================== */
+
+  --ca-shadow-sm:  0 1px 3px rgba(30, 36, 68, 0.08);
+  --ca-shadow-md:  0 4px 16px rgba(30, 36, 68, 0.12);
+  --ca-shadow-lg:  0 8px 32px rgba(30, 36, 68, 0.16);
+  --ca-shadow-xl:  0 16px 48px rgba(30, 36, 68, 0.20);
+
+
+  /* ===========================
+     MOTION
+     =========================== */
+
+  --ca-duration-fast:   150ms;
+  --ca-duration-normal: 250ms;
+  --ca-duration-slow:   400ms;
+  --ca-ease-default:    cubic-bezier(0.4, 0, 0.2, 1);
+  --ca-ease-in:         cubic-bezier(0.4, 0, 1, 1);
+  --ca-ease-out:        cubic-bezier(0, 0, 0.2, 1);
+
+
+  /* ===========================
+     LAYOUT
+     =========================== */
+
+  --ca-container-sm:  640px;
+  --ca-container-md:  768px;
+  --ca-container-lg:  1024px;
+  --ca-container-xl:  1280px;
+  --ca-container-2xl: 1440px;
+
+  --ca-section-padding-y: var(--ca-space-24);
+  --ca-section-padding-x: var(--ca-space-8);
+}

@@ -1,0 +1,71 @@
+/**
+ * Creative Agntcy — Button Components
+ * Import tokens.css before this file.
+ */
+
+/* === Base === */
+.ca-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--ca-space-2);
+  padding: var(--ca-space-3) var(--ca-space-8);
+  font-family: var(--ca-font-body);
+  font-size: var(--ca-text-base);
+  font-weight: var(--ca-weight-semibold);
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  border: 2px solid transparent;
+  border-radius: var(--ca-radius-sm);
+  cursor: pointer;
+  transition: all var(--ca-duration-normal) var(--ca-ease-default);
+  white-space: nowrap;
+}
+
+/* === Primary (Yellow on Navy) === */
+.ca-btn-primary {
+  background: var(--ca-yellow);
+  color: var(--ca-navy);
+  border-color: var(--ca-yellow);
+}
+
+.ca-btn-primary:hover {
+  background: var(--ca-yellow-dark);
+  border-color: var(--ca-yellow-dark);
+  transform: translateY(-1px);
+  box-shadow: var(--ca-shadow-md);
+}
+
+/* === Secondary (Outlined — White/Navy) === */
+.ca-btn-secondary {
+  background: transparent;
+  color: var(--ca-navy);
+  border-color: var(--ca-navy);
+}
+
+.ca-btn-secondary:hover {
+  background: var(--ca-navy);
+  color: var(--ca-white);
+}
+
+/* === Ghost (Outlined — White on Dark BG) === */
+.ca-btn-ghost {
+  background: transparent;
+  color: var(--ca-white);
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+.ca-btn-ghost:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: var(--ca-white);
+}
+
+/* === Sizes === */
+.ca-btn-sm {
+  padding: var(--ca-space-2) var(--ca-space-5);
+  font-size: var(--ca-text-sm);
+}
+
+.ca-btn-lg {
+  padding: var(--ca-space-4) var(--ca-space-12);
+  font-size: var(--ca-text-lg);
+}

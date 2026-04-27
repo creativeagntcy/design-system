@@ -1,0 +1,97 @@
+/**
+ * Creative Agntcy — Typography Component Classes
+ * Import tokens.css before this file.
+ */
+
+/* === Eyebrow Label === */
+.ca-eyebrow {
+  font-family: var(--ca-font-mono);
+  font-size: var(--ca-text-xs);
+  font-weight: var(--ca-weight-regular);
+  letter-spacing: var(--ca-tracking-widest);
+  text-transform: uppercase;
+  color: var(--ca-yellow); /* on dark bg */
+}
+
+.ca-eyebrow--light {
+  color: var(--ca-navy); /* on light bg */
+}
+
+/* === Display Heading === */
+.ca-heading-display {
+  font-family: var(--ca-font-heading);
+  font-size: clamp(var(--ca-text-4xl), 5vw, var(--ca-text-6xl));
+  font-weight: var(--ca-weight-bold);
+  line-height: var(--ca-leading-tight);
+  color: var(--ca-white);
+}
+
+/* === H1 === */
+.ca-h1 {
+  font-family: var(--ca-font-heading);
+  font-size: clamp(var(--ca-text-3xl), 4vw, var(--ca-text-5xl));
+  font-weight: var(--ca-weight-bold);
+  line-height: var(--ca-leading-tight);
+  color: var(--ca-navy);
+}
+
+/* === H2 === */
+.ca-h2 {
+  font-family: var(--ca-font-heading);
+  font-size: clamp(var(--ca-text-2xl), 3vw, var(--ca-text-4xl));
+  font-weight: var(--ca-weight-bold);
+  line-height: var(--ca-leading-snug);
+  color: var(--ca-navy);
+}
+
+/* === H3 === */
+.ca-h3 {
+  font-family: var(--ca-font-heading);
+  font-size: clamp(var(--ca-text-xl), 2vw, var(--ca-text-3xl));
+  font-weight: var(--ca-weight-bold);
+  line-height: var(--ca-leading-snug);
+  color: var(--ca-navy);
+}
+
+/* === Body Lead === */
+.ca-lead {
+  font-family: var(--ca-font-body);
+  font-size: var(--ca-text-lg);
+  font-weight: var(--ca-weight-light);
+  line-height: var(--ca-leading-relaxed);
+  color: var(--ca-gray-800);
+}
+
+/* === Body === */
+.ca-body {
+  font-family: var(--ca-font-body);
+  font-size: var(--ca-text-base);
+  font-weight: var(--ca-weight-regular);
+  line-height: var(--ca-leading-normal);
+  color: var(--ca-gray-800);
+}
+
+/* === Caption === */
+.ca-caption {
+  font-family: var(--ca-font-body);
+  font-size: var(--ca-text-sm);
+  font-weight: var(--ca-weight-regular);
+  line-height: var(--ca-leading-normal);
+  color: var(--ca-gray-600);
+}
+
+/* === On Dark Variants === */
+.ca-on-dark .ca-h1,
+.ca-on-dark .ca-h2,
+.ca-on-dark .ca-h3 {
+  color: var(--ca-white);
+}
+
+.ca-on-dark .ca-lead,
+.ca-on-dark .ca-body {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.ca-on-dark .ca-caption {
+  color: rgba(255, 255, 255, 0.6);
+}
